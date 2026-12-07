@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair1",
+  "domain": "computer science (time-series forecasting)",
+  "paper_a": {
+    "title": "Autoformer: Decomposition Transformers with Auto-Correlation for Long-Term Series Forecasting",
+    "authors": "Haixu Wu, Jiehui Xu, Jianmin Wang, Mingsheng Long",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2106.13008"
+  },
+  "paper_b": {
+    "title": "Are Transformers Effective for Time Series Forecasting?",
+    "authors": "Ailing Zeng, Muxi Chen, Lei Zhang, Qiang Xu",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2205.13504"
+  },
+  "conflicting_claim": "Whether Transformer-based architectures are the best choice for long-term time-series forecasting: Paper A presents a decomposition Transformer as state of the art, while Paper B shows that a very simple one-layer linear model (DLinear) beats Transformer forecasters, including Autoformer, on the same standard benchmarks.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract and Section 4 (experiments): Autoformer is reported as state of the art on six benchmarks (energy, traffic, economics, weather, disease), with about a 38% relative improvement over earlier models; the main multivariate results table compares it only against other Transformer-style and RNN/CNN baselines, not against a plain linear model.",
+  "evidence_b": "Abstract and Section 5 (experiments): DLinear (a linear layer, optionally with a trend/seasonal decomposition) outperforms Autoformer and the other Transformer baselines in nearly all settings on the same kind of benchmarks, often by a large margin (the headline figure is roughly 20-50%). The look-back-window analysis shows Transformer accuracy does not improve with longer inputs, while DLinear's does.",
+  "explanation": "Both papers study long-term forecasting on largely the same public datasets, but they reach opposite conclusions about whether Transformer architectures deserve to be called state of the art. Paper A never compares against a simple linear baseline, so its ranking only holds among Transformer-family models. Paper B adds exactly that missing baseline and finds it wins, and argues that self-attention is permutation-invariant and so throws away temporal order. The disagreement is therefore a direct contradiction of results, with an obvious cause: a missing baseline in the earlier paper. Paper B's attention-loses-order explanation is a hypothesis it supports with ablations, not a proof."
+}

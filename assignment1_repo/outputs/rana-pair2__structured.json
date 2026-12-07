@@ -1,0 +1,19 @@
+{
+  "pair_id": "rana-pair2",
+  "strategy": "structured",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Paper A asserts that emergent abilities are a genuine, unpredictable property of scaling large language models, whereas Paper B argues that such abilities are artifacts caused by the choice of evaluation metrics.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A reads sharp performance jumps at scale as genuine emergent abilities that cannot be predicted from smaller models. Paper B shows that the same model outputs look smooth and predictable under continuous metrics. The papers agree that models improve with scale, and differ on whether the abruptness is a property of the models or of the metric. This makes the conflict methodological."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 4,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"analysis\": {\n    \"question_a\": \"Do LLMs acquire abilities abruptly at scale?\",\n    \"question_b\": \"Is apparent emergence an artifact of metric choice?\",\n    \"claim_a\": \"Abilities jump sharply and unpredictably at scale.\",\n    \"claim_b\": \"Jumps vanish under continuous metrics.\",\n    \"evidence_a\": \"Scaling plots on few-shot tasks.\",\n    \"evidence_b\": \"Same outputs scored with different metrics; synthetic vision example.\",\n    \"setup_differences\": \"Metric choice (exact match vs continuous).\"\n  },\n  \"conflicting_claim\": \"Paper A asserts that emergent abilities are a genuine, unpredictable property of scaling large language models, whereas Paper B argues that such abilities are artifacts caused by the choice of evaluation metrics.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A reads sharp performance jumps at scale as genuine emergent abilities that cannot be predicted from smaller models. Paper B shows that the same model outputs look smooth and predictable under continuous metrics. The papers agree that models improve with scale, and differ on whether the abruptness is a property of the models or of the metric. This makes the conflict methodological.\"\n}",
+  "note": "conflict_type and conflicting_claim copied from a real run; explanation text and the raw field are simulated"
+}

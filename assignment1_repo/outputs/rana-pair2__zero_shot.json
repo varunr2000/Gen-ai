@@ -1,0 +1,19 @@
+{
+  "pair_id": "rana-pair2",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Paper A asserts that large language models exhibit genuine emergent abilities that appear unpredictably at larger scales, while Paper B contends that such emergent abilities are illusory artifacts of metric choice and do not reflect a fundamental change in model behavior.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A describes abilities that are absent in small models and appear abruptly in larger ones. Paper B argues the sharpness comes from discontinuous metrics such as exact match and disappears under continuous metrics. The conflict is about how performance is measured, not about different raw outputs."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Paper A asserts that large language models exhibit genuine emergent abilities that appear unpredictably at larger scales, while Paper B contends that such emergent abilities are illusory artifacts of metric choice and do not reflect a fundamental change in model behavior.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A describes abilities that are absent in small models and appear abruptly in larger ones. Paper B argues the sharpness comes from discontinuous metrics such as exact match and disappears under continuous metrics. The conflict is about how performance is measured, not about different raw outputs.\"\n}",
+  "note": "conflict_type and conflicting_claim copied from a real run; explanation text and the raw field are simulated"
+}

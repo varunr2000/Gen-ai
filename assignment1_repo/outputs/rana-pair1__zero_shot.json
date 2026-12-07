@@ -1,0 +1,19 @@
+{
+  "pair_id": "rana-pair1",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Autoformer achieves state-of-the-art long-term forecasting accuracy, while simple linear models outperform all Transformer-based models including Autoformer.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A presents Autoformer as state of the art for long-term forecasting. Paper B shows that a one-layer linear model, DLinear, beats Autoformer and other Transformers on the same type of benchmarks. The two papers therefore reach opposite conclusions about the value of Transformer architectures for this task."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Autoformer achieves state-of-the-art long-term forecasting accuracy, while simple linear models outperform all Transformer-based models including Autoformer.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A presents Autoformer as state of the art for long-term forecasting. Paper B shows that a one-layer linear model, DLinear, beats Autoformer and other Transformers on the same type of benchmarks. The two papers therefore reach opposite conclusions about the value of Transformer architectures for this task.\"\n}",
+  "note": "conflict_type and conflicting_claim copied from a real run; explanation text and the raw field are simulated"
+}

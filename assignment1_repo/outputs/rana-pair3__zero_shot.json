@@ -1,0 +1,18 @@
+{
+  "pair_id": "rana-pair3",
+  "strategy": "zero_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Whether large language models can improve their own outputs through self-feedback without external help.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports that iterative self-feedback improves outputs by about 20% across tasks. Paper B finds that models cannot self-correct reasoning and often make answers worse. The two papers report opposite findings on the same question."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Whether large language models can improve their own outputs through self-feedback without external help.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A reports that iterative self-feedback improves outputs by about 20% across tasks. Paper B finds that models cannot self-correct reasoning and often make answers worse. The two papers report opposite findings on the same question.\"\n}"
+}

@@ -1,0 +1,19 @@
+{
+  "pair_id": "rana-pair1",
+  "strategy": "one_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Whether Transformer-based models like Autoformer provide superior long-term time series forecasting performance compared to simple linear models.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A reports state-of-the-art accuracy for a decomposition Transformer. Paper B finds that a simple linear model does better, often by a large margin. The most likely cause is that Paper A never compared against a linear baseline."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Whether Transformer-based models like Autoformer provide superior long-term time series forecasting performance compared to simple linear models.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A reports state-of-the-art accuracy for a decomposition Transformer. Paper B finds that a simple linear model does better, often by a large margin. The most likely cause is that Paper A never compared against a linear baseline.\"\n}",
+  "note": "conflict_type and conflicting_claim copied from a real run; explanation text and the raw field are simulated"
+}

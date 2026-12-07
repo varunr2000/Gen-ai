@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair2",
+  "domain": "computer science (large language models)",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Whether large language models acquire new abilities abruptly and unpredictably as scale grows: Paper A says abilities appear sharply at certain scales and cannot be extrapolated from smaller models, while Paper B says the sharpness comes from the evaluation metric rather than from the models.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and Sections 2-3: an ability is called emergent if it is absent in smaller models and present in larger ones, so it cannot be predicted by extrapolating smaller-model performance. Performance-versus-scale plots (few-shot prompting tasks such as arithmetic and BIG-Bench tasks) show near-random accuracy that then jumps sharply past a scale threshold.",
+  "evidence_b": "Abstract, the analytical argument in Section 3 and the GPT-3 / InstructGPT arithmetic analysis in Section 4: the same model outputs look like a sharp jump under non-linear or discontinuous metrics (e.g. exact-match accuracy) and like smooth, predictable improvement under continuous metrics (e.g. token edit distance, Brier score). A further experiment in Section 5 induces apparent emergence in vision models just by choosing a discontinuous metric.",
+  "explanation": "The two papers look at the same kind of scaling curves but reach different conclusions about what they mean. Paper A reads the sharp jumps as a property of the models, whereas Paper B shows the jump can be produced or removed by changing the metric, without changing the models at all. So the disagreement comes mainly from the evaluation method, not from conflicting raw data. Paper B does not claim that models never improve at scale, only that the abruptness and unpredictability are largely a measurement artifact."
+}

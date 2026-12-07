@@ -1,0 +1,19 @@
+{
+  "pair_id": "rana-pair2",
+  "strategy": "one_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Whether large language models exhibit genuine emergent abilities that appear unpredictably at larger scales.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A treats sharp performance jumps at scale as evidence of emergence. Paper B re-analyses similar results and shows smooth improvement under continuous metrics. The disagreement therefore comes from the choice of evaluation metric."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Whether large language models exhibit genuine emergent abilities that appear unpredictably at larger scales.\",\n  \"conflict_type\": \"methodological_disagreement\",\n  \"explanation\": \"Paper A treats sharp performance jumps at scale as evidence of emergence. Paper B re-analyses similar results and shows smooth improvement under continuous metrics. The disagreement therefore comes from the choice of evaluation metric.\"\n}",
+  "note": "conflict_type and conflicting_claim copied from a real run; explanation text and the raw field are simulated"
+}

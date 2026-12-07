@@ -1,0 +1,18 @@
+{
+  "pair_id": "rana-pair3",
+  "strategy": "one_shot",
+  "model": "openai/gpt-oss-120b",
+  "answer": {
+    "conflicting_claim": "Whether iterative self-feedback improves LLM outputs without external verification.",
+    "conflict_type": "contradictory_results",
+    "explanation": "Paper A finds consistent gains from self-refinement across several tasks. Paper B finds that self-correction without external feedback does not help reasoning and can reduce accuracy. These are opposing results on whether intrinsic self-correction works."
+  },
+  "format_checks": {
+    "valid_json": true,
+    "has_keys": true,
+    "valid_type": true,
+    "explanation_sentences": 3,
+    "sentences_ok": true
+  },
+  "raw": "{\n  \"conflicting_claim\": \"Whether iterative self-feedback improves LLM outputs without external verification.\",\n  \"conflict_type\": \"contradictory_results\",\n  \"explanation\": \"Paper A finds consistent gains from self-refinement across several tasks. Paper B finds that self-correction without external feedback does not help reasoning and can reduce accuracy. These are opposing results on whether intrinsic self-correction works.\"\n}"
+}

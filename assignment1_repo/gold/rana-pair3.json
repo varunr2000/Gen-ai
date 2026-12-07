@@ -1,0 +1,21 @@
+{
+  "pair_id": "rana-pair3",
+  "domain": "computer science (large language models)",
+  "paper_a": {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "authors": "Aman Madaan, Niket Tandon, Prakhar Gupta, Skyler Hallinan, Luyu Gao, Sarah Wiegreffe, Uri Alon, Nouha Dziri, Shrimai Prabhumoye, Yiming Yang, Shashank Gupta, Bodhisattwa Prasad Majumder, Katherine Hermann, Sean Welleck, Amir Yazdanbakhsh, Peter Clark",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2303.17651"
+  },
+  "paper_b": {
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet",
+    "authors": "Jie Huang, Xinyun Chen, Swaroop Mishra, Huaixiu Steven Zheng, Adams Wei Yu, Xinying Song, Denny Zhou",
+    "year": 2024,
+    "doi_or_url": "https://arxiv.org/abs/2310.01798"
+  },
+  "conflicting_claim": "Whether an LLM can improve its own outputs by critiquing them without any external feedback: Paper A reports consistent gains from iterative self-feedback across many tasks, whereas Paper B finds that intrinsic self-correction does not help, and often hurts, on reasoning tasks.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract and the main results table (Section 3/4): Self-Refine improves outputs by about 20% absolute on average over seven tasks (dialogue response generation, code optimization, code readability, math reasoning, sentiment reversal, acronym generation, constrained generation) with no extra training or supervision. The gain on math reasoning is small compared with the other tasks, and the stronger results are on tasks with subjective or open-ended quality criteria.",
+  "evidence_b": "Abstract, Section 3 (the role of oracle labels in earlier self-correction work) and Section 4 (results on GSM8K, CommonSenseQA and HotpotQA): without oracle answers to decide when to stop, accuracy stays flat or drops after self-correction, because the model more often changes a correct answer to a wrong one than the reverse. Section 5 also shows that a fair comparison against self-consistency removes much of the apparent benefit of multi-agent debate.",
+  "explanation": "The papers do not test the same thing under the same conditions. Paper A shows gains over a broad mix of generation, code and (weakly) math tasks, while Paper B restricts itself to reasoning tasks and removes any external signal, including oracle labels that earlier work used to decide when to stop. Much of the conflict is therefore about scope and definition: what counts as self-correction, which tasks, and whether external information leaks in. On the reasoning tasks where the two overlap (math), the findings are fairly consistent, in that gains are small or absent. The strongest claim in Paper A's wording, that self-feedback works generally, does not carry over to reasoning without a verifier."
+}
